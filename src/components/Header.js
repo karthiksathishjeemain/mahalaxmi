@@ -13,7 +13,7 @@ function Header() {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <h1>Mahalaxmi Security</h1>
+            <h1>Mahalaxmi Facility</h1>
           </div>
           <button className="menu-toggle" onClick={toggleMenu}>
             <span></span>
